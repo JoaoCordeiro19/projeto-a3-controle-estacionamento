@@ -4,7 +4,9 @@ Projeto acadêmico da UC Modelagem de Software – 2026/2. O banco controla clie
 
 ## Integrantes
 
-- [Inserir RA e nome completo de cada integrante]
+- João Vitor Cordeiro da Silva RA: 8261103091
+- Michael dos Santos Silva RA: 824118724
+- João Pedro Silva de Oliveira RA: 821225047
 
 ## Tecnologias e ferramentas
 
