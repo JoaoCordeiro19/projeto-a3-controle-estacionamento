@@ -20,8 +20,8 @@ Projeto acadêmico da UC Modelagem de Software – 2026/2. O banco controla clie
 ```text
 README.md
 docs/
-  01-conceitual/       # inserir aqui imagem e arquivo do modelo conceitual
-  02-logico/           # inserir aqui imagem e arquivo do modelo lógico
+  01-conceitual/       
+  02-logico/          
   03-fisico/descricao.md
   decisoes.md
 sql/
