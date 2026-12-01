@@ -54,9 +54,3 @@ As decisões tomadas para completar regras omissas e adaptar os relacionamentos 
 ## Dados
 
 Os dados de teste são fictícios. A base de marcas e modelos é a disponibilizada pelo professor.
-
-## Licença
-
-Código e dados fictícios disponibilizados para fins acadêmicos. Sugestão: MIT para o código, mantendo a atribuição da base fornecida pelo professor.
-
-Os resultados das 17 consultas com os dados de teste estão registrados em `docs/resultados-consultas.md`.
