@@ -43,9 +43,6 @@ sql/
 
 A ordem dos scripts é obrigatória. A primeira etapa cria as tabelas fornecidas `marca` e `modelo`, que não devem ser alteradas. Os demais scripts criam e populam as tabelas do grupo.
 
-## Consultas obrigatórias
-
-O arquivo `sql/03-consultas.sql` contém as 17 consultas numeradas, com o enunciado de cada pergunta em comentário.
 
 ## Decisões e limitações
 
